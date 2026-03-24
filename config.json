@@ -1,0 +1,8 @@
+{
+  "interval": 30,
+  "urls": [
+    "https://google.com",
+    "https://github.com",
+    "https://httpstat.us/500"
+  ]
+}
